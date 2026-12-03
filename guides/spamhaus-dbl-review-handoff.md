@@ -33,3 +33,24 @@ Start by checking the domain in the Spamhaus Reputation Checker. An IP-based lis
 Use a working address the current form accepts. If the suspended-domain route requires making a working registrant email public, the owner can give consent in the account, check visibility and schedule the return to the previous privacy setting once the verification step is complete and the case permits it. Continue through the official acknowledgement and form, then follow the email link.
 
 A completed repair, a verified mailbox and a removal decision are three separate entries in the ticket. Keeping the time beside each one gives the next engineer a practical answer when the customer asks why mail is still affected. [Account instructions](https://nicenic.com/support/How-to-Request-Spamhaus-DBL-Removal-from-Your-NiceNIC-Account-4895) · [Official listing lookup](https://check.spamhaus.org/)
+
+
+## Worked example: one-minute removal
+
+NiceNIC reports that this removal took about a minute. As with domain contact verification, the owner opened the email and followed its link. In the handoff record, distinguish the request being received, the removal confirmation and the fresh checker result. If Spamhaus opens a ticket for review, record that outcome and follow up there.
+
+![After submission, Spamhaus asks the owner to check their email.](https://nicenicglobal.wordpress.com/wp-content/uploads/2026/12/clipboard.jpeg)
+
+*After submission, Spamhaus asks the owner to check their email.*
+
+![The owner receives a verification link for this request. Private details are hidden here.](https://nicenicglobal.wordpress.com/wp-content/uploads/2026/12/clipboard-1.jpeg)
+
+*The owner receives a verification link for this request. Private details are hidden here.*
+
+![After email verification, Spamhaus confirms that it processed the removal. Other servers may take time to update.](https://nicenicglobal.wordpress.com/wp-content/uploads/2026/12/clipboard-2.jpeg)
+
+*After email verification, Spamhaus confirms that it processed the removal. Other servers may take time to update.*
+
+![A fresh lookup for the same domain showed “has no issues” at the time of the check.](https://nicenicglobal.wordpress.com/wp-content/uploads/2026/12/clipboard-3.jpeg)
+
+*A fresh lookup for the same domain showed “has no issues” at the time of the check.*
